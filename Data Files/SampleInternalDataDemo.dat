@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DataFileEntity>
+   <description></description>
+   <name>SampleInternalDataDemo</name>
+   <tag></tag>
+   <connectionProperties/>
+   <containsHeaders>true</containsHeaders>
+   <csvSeperator></csvSeperator>
+   <dataFileGUID>c3cca535-df50-4e3d-ae66-ac4577d20511</dataFileGUID>
+   <dataSourceUrl></dataSourceUrl>
+   <driver>InternalData</driver>
+   <data>W41y3Zy0</data>
+   <data>wmEE1WhA</data>
+   <data>mDKncOYx</data>
+   <data>somiC1s2</data>
+   <data>flLWTExM</data>
+   <data>sPxg4X2N</data>
+   <data>EvTSGQVf</data>
+   <data>fSekjt97</data>
+   <data>9kRkoWgB</data>
+   <data>jp6WzXnD</data>
+   <internalDataColumns>
+      <columnIndex>0</columnIndex>
+      <name>codes</name>
+      <size>10</size>
+   </internalDataColumns>
+   <isInternalPath>false</isInternalPath>
+   <query></query>
+   <secureUserAccount>false</secureUserAccount>
+   <sheetName></sheetName>
+   <usingGlobalDBSetting>false</usingGlobalDBSetting>
+</DataFileEntity>

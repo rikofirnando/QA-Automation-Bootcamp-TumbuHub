@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC001 - Activation Codes VPS Proxmox Ubuntu</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>c06f5498-c55e-4042-b0f0-dcfb7091346b</testCaseGuid>
+</TestCaseEntity>

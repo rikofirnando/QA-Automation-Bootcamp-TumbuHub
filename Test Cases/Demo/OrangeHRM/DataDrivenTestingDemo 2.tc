@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>DataDrivenTestingDemo 2</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>f47e273c-13cf-4aad-b9a4-c9ff6867a00c</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>14d248d6-b269-408a-8e44-ecd289794988</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>findTestData('SampleInternalDataDemo')</defaultValue>
+      <description></description>
+      <id>14d248d6-b269-408a-8e44-ecd289794988</id>
+      <masked>false</masked>
+      <name>activationCodesXCODE</name>
+   </variable>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Sebagai pengguna saya ingin login OrangeHRM</description>
+   <name>TC001 - Login OrangeHRM</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>39c1d979-8987-4df2-ab11-7ef8d7ba9dc8</testCaseGuid>
+</TestCaseEntity>

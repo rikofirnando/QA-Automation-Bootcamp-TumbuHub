@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>DataDrivenTestingDemo</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>061bbb82-a774-4d60-8484-7186a9d7b6f2</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>7d297366-a5f6-4f2a-9d9b-84a6aad237c2</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>findTestData('activation_codes')</defaultValue>
+      <description></description>
+      <id>7d297366-a5f6-4f2a-9d9b-84a6aad237c2</id>
+      <masked>false</masked>
+      <name>activationCodesXCODE</name>
+   </variable>
+</TestCaseEntity>
